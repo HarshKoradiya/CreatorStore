@@ -1,3 +1,20 @@
 spring:
   application:
     name: CreatorStore
+  # Database Information
+  datasource:
+    url: jdbc:postgresql://aws-1-ap-northeast-1.pooler.supabase.com:5432/postgres
+    username: postgres.mcohymgjvoqrexcrmnzk
+    password: 4Bfi7qWodN7K5isN
+
+  # Hibernate ORM Configuration
+  # Hibernate Same like Prisma but this works with java
+  # jpa : jekarta  Persistance Api
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
